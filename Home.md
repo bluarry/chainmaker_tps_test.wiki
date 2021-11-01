@@ -55,6 +55,7 @@ go get -u
         - "../build/config/node1/certs/ca/wx-org2.chainmaker.org"
 ```
 *同理，sdk_config1.yml也需要修改*
+如目录相对结构没有变化，可不进行修改
 ## 安装链码，执行测试
 ### 1. 安装链码
 此项目的测试程序，自动会安装链码`rust-asset-management-1.0.0.wasm`
@@ -62,6 +63,7 @@ go get -u
 ```bash
 ${项目根目录}/test/sdkop/ConstConfig.go
 ```
+请按照实际测试需求进行修改,如无特殊需求，可不进行修改
 ### 2.执行测试
 如果一切顺利的话，此时你执行以下代码将执行成功，并且有显示具体的TPS数值。
 ```bash
